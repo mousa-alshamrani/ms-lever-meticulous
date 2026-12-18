@@ -103,5 +103,10 @@ $$P(V) = P_{\max} - \frac{k}{A^2} \cdot V$$
 
 # Attribution & License
 
-Created by **Sallooum** & **Mou** — **Caffeine Hub** (`https://caf-hub.com/articles/brofayl-ms-lever-ttbyk-fyzyaaa-allyfr-alhkyky-aal-mkyn-meticulous-7tDgTv`).  
+Created by **Slom** & **Mou** — **Caffeine Hub** (`https://caf-hub.com/articles/brofayl-ms-lever-ttbyk-fyzyaaa-allyfr-alhkyky-aal-mkyn-meticulous-7tDgTv`).  
 Licensed under **CC BY-NC 4.0** (Free for personal use and sharing with clear attribution to the authors and original Caffeine Hub link; commercial use without permission is prohibited).
+
+## الحقوق والترخيص
+تم تطوير هذا العمل بواسطة **سلوم وموسى (Slom & Mou)** — **[كافيين هب (Caffeine Hub)](https://caf-hub.com/articles/brofayl-ms-lever-ttbyk-fyzyaaa-allyfr-alhkyky-aal-mkyn-meticulous-7tDgTv)**.
+
+مرخّص بموجب **CC BY-NC 4.0** (متاح مجاناً للاستخدام الشخصي والمشاركة بشرط نسب العمل بوضوح للمؤلفين وإرفاق رابط المقال الأصلي في كافيين هب؛ ويُمنع الاستخدام التجاري دون إذن مسبق).
