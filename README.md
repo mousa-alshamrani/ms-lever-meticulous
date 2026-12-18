@@ -3,7 +3,7 @@ M&amp;S Lever: True spring-lever physics profile for the Meticulous espresso mac
 # M&S Lever Profile (Meticulous)
 
 **Applying Real Spring-Lever Physics to the Meticulous Espresso Machine**  
-Developed through a collaborative initiative by **Caffeine Hub** (`caf-hub.com`) members: **Sallooum** (Physical Data & Step Engineering) and **Mou** (Profile Architecture & JSON Implementation).
+Developed through a collaborative initiative by **Caffeine Hub** (`caf-hub.com`) members: **slom** (Physical Data & Step Engineering) and **Mou** (Profile Architecture & JSON Implementation).
 
 > **Official Article & Community Discussion:**  
 > [Read the full guide and join the discussion on Caffeine Hub]([https://caf-hub.com/articles/brofayl-ms-lever-ttbyk-fyzyaaa-allyfr-alhkyky-aal-mkyn-meticulous-7tDgTv](https://caf-hub.com/en/articles/brofayl-ms-lever-ttbyk-fyzyaaa-allyfr-alhkyky-aal-mkyn-meticulous-7tDgTv))
